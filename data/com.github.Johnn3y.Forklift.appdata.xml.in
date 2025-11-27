@@ -45,4 +45,11 @@
     </release>
   </releases> 
   <translation type="gettext">Forklift</translation>
+  <keywords>
+    <keyword>video downloader</keyword>
+    <keyword>audio converter</keyword>
+    <keyword>youtube download</keyword>
+    <keyword>soundcloud downloader</keyword>
+    <keyword>mp3 extractor</keyword>
+  </keywords>
 </component>
